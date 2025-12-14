@@ -13,16 +13,43 @@
             color: rgb(183, 183, 236);
         }
 
-        header, main {
+        header,
+        main {
             padding: 40px;
         }
 
         #rocket {
+            position: absolute;
+            top: 400px;
+            left: 200px;
+            ;
             width: 180px;
+            transition: all 1s;
+        }
+
+        #planet {
+            position: fixed;
+            top: 120px;
+            left: 60%;
+            width: 280px;
+            z-index: -1;
+            transition: all 1s;
         }
 
         .hide {
             opacity: 0;
+        }
+
+        .up {
+            top: 800px !important;
+        }
+
+        .left {
+            left: -800px !important;
+        }
+
+        .left-shift {
+            left: 30% !important;
         }
     </style>
 </head>
@@ -32,19 +59,24 @@
         <h1>Lorem, ipsum dolor.</h1>
     </header>
     <main>
+        <img src="images/Mercury_in_true_color.png" id="planet" class="" />
         <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur ut in, ipsum exercitationem minus quos
+            totam, odio voluptate neque quibusdam ipsa omnis eos facilis? Tempore non fugiat numquam iusto? Quis.</p>
         <div class="figure">
-            <img id="rocket" src="images/rb_3704.png" class="hide" />
+            <img id="rocket" src="images/rb_3704.png" class="left up" />
         </div>
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias accusantium nobis incidunt maiores debitis
             similique reiciendis libero voluptatum exercitationem quos animi velit natus optio, officia sit non, sunt
             qui expedita.</p>
+
         <p>Expedita, in esse dicta exercitationem provident ut omnis maxime quod cumque soluta nisi, recusandae quo
             labore, dolore nam qui ratione delectus! Perspiciatis sit voluptate doloremque cum! Aliquam cupiditate
             eligendi cumque!</p>
         <p>Impedit eius tenetur suscipit quidem dolorem ex sapiente adipisci. Perferendis et accusantium voluptate earum
             doloremque dolores sed, unde ut? Ipsam, possimus laudantium accusamus vero voluptatum iste fugit dolores
             nobis maiores!</p>
+
         <p>Animi hic quod vero cupiditate exercitationem iste alias, sequi sapiente reprehenderit temporibus fugit quae
             laboriosam ut. Iusto quos ipsum sunt maxime soluta qui commodi quasi impedit, aspernatur modi iste odit?</p>
         <p>Ipsam tempora quos optio est? Quis, aliquam iure iste nobis animi cupiditate soluta reiciendis sint beatae
